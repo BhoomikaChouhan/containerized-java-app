@@ -1,4 +1,4 @@
-# Containerized VProfile Application
+# Containerized Java Application
 
 ![Docker](https://img.shields.io/badge/Container-Docker-blue)
 ![Java](https://img.shields.io/badge/App-Java-orange)
